@@ -1,0 +1,78 @@
+{
+  "renderer": "balatro-love-webgl2",
+  "generatedAt": "2026-07-20T22:37:05.882Z",
+  "shader": "splash",
+  "shaderFile": "E:\\Documentos\\Cherax\\Lua\\workplace\\BalatroDump\\resources\\shaders\\splash.fs",
+  "shaderSha256": "ca20993fa5d92d5441f2ff09441fdf8eff4310ccc71f946caa5425003b7ee24f",
+  "inputFile": null,
+  "inputSize": [
+    1,
+    1
+  ],
+  "crop": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "output": "E:\\Documentos\\Cherax\\Lua\\workplace\\BalatroDump\\downloaded_assets\\shader_media\\splash.gif",
+  "width": 1280,
+  "height": 720,
+  "fps": 12,
+  "duration": 12,
+  "frameCount": 144,
+  "timeStart": 0,
+  "timeScale": 1,
+  "presetUniforms": {
+    "dissolve": 0,
+    "shadow": false,
+    "burn_colour_1": [
+      1,
+      0.25,
+      0.05,
+      0
+    ],
+    "burn_colour_2": [
+      1,
+      0.85,
+      0.1,
+      0
+    ],
+    "hovering": 0,
+    "gold_seal": [
+      1,
+      0.82,
+      0.2,
+      1
+    ],
+    "amount": 1,
+    "id": 1,
+    "vort_speed": 0.55,
+    "colour_1": [
+      0.98,
+      0.18,
+      0.25,
+      1
+    ],
+    "colour_2": [
+      0.04,
+      0.48,
+      0.92,
+      1
+    ],
+    "mid_flash": 0.08,
+    "vort_offset": 0
+  },
+  "uniformOverrides": {},
+  "activeUniforms": [
+    "colour_1",
+    "colour_2",
+    "love_ScreenSize",
+    "love_Texture",
+    "love_UvRect",
+    "mid_flash",
+    "time",
+    "vort_offset",
+    "vort_speed"
+  ]
+}

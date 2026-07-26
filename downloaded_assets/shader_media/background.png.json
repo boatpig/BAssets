@@ -1,0 +1,84 @@
+{
+  "renderer": "balatro-love-webgl2",
+  "generatedAt": "2026-07-20T15:24:23.272Z",
+  "shader": "background",
+  "shaderFile": "E:\\Documentos\\Cherax\\Lua\\workplace\\BalatroDump\\resources\\shaders\\background.fs",
+  "shaderSha256": "81a512572b159d247ca747de36335bc47c933178cb5f6fb914ec6ce74dabf632",
+  "inputFile": null,
+  "inputSize": [
+    1,
+    1
+  ],
+  "crop": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "output": "E:\\Documentos\\Cherax\\Lua\\workplace\\BalatroDump\\downloaded_assets\\shader_media\\background.png",
+  "width": 640,
+  "height": 360,
+  "fps": null,
+  "duration": null,
+  "frameCount": 1,
+  "timeStart": 1.5,
+  "timeScale": 1,
+  "presetUniforms": {
+    "dissolve": 0,
+    "shadow": false,
+    "burn_colour_1": [
+      1,
+      0.25,
+      0.05,
+      0
+    ],
+    "burn_colour_2": [
+      1,
+      0.85,
+      0.1,
+      0
+    ],
+    "hovering": 0,
+    "gold_seal": [
+      1,
+      0.82,
+      0.2,
+      1
+    ],
+    "amount": 1,
+    "id": 1,
+    "colour_1": [
+      0.08,
+      0.39,
+      0.62,
+      1
+    ],
+    "colour_2": [
+      0.91,
+      0.18,
+      0.27,
+      1
+    ],
+    "colour_3": [
+      0.03,
+      0.08,
+      0.12,
+      1
+    ],
+    "contrast": 2.4,
+    "spin_amount": 0.18
+  },
+  "uniformOverrides": {},
+  "activeUniforms": [
+    "colour_1",
+    "colour_2",
+    "colour_3",
+    "contrast",
+    "love_ScreenSize",
+    "love_Texture",
+    "love_UvRect",
+    "spin_amount",
+    "spin_time",
+    "time"
+  ]
+}
